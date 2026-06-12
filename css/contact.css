@@ -1,0 +1,87 @@
+.contact{
+    background: linear-gradient(to right,#0d1b2a,#1b263b);/*تدرج لوني افقي من اليسار الى اليمين الوان داكنه قريبه من بعضها البعض*/
+    color: white;
+    padding: 80px 20px;
+        text-align: center  ;
+}
+/* body{
+    background: linear-gradient(to right,#0d1b2a,#1b263b);
+} */
+.contact h1{
+    color: #eebf63;
+    font-size: 2.3rem;/*الخط الجذري*/
+    margin-bottom: 10px;
+
+}
+.contact p{
+    color: #ccc;
+    margin-bottom: 50px;
+    font-size: 1.1rem;
+}
+.contact-contact{/*تحضن الحاويات +النماذج*/
+display: flex;
+flex-wrap: wrap;/*اذا كان العرض ضيقا العنصر سينتقل لسط جديد*/
+justify-content: center;    /*يجعل العنصر افقيا في منتصف الحاويه*/
+gap: 40px;
+max-width: 1000px;
+margin: auto;/* جعل الحاوية داخل مساحة القسم يساوي المسافه من اليمن واليسار تلقائيا*/
+
+}
+/* بطاقة المعلومات */
+.contact-info{
+    /* الحد الابتدائي px300
+    يمكن ان يكبر ليملأ الفراغ او ينكمش حسب المساحة */
+    flex: 1 1 300px;
+    background: rgba(255, 255, 255, 0.1);
+    /* خلفية بيضاء شفافه عاتمه 10% عاتمه تتيح روية الالون التدرجي تحتها */
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2); /* ضل خفيف تحت البطاقة لرفعها بصريا عن الخلفية */
+
+}
+.info-box{
+    margin-bottom: 25px;
+    
+}
+.info-box i{
+    font-size: 2rem;
+    color: #eebf63;
+    margin-bottom: 100px;
+}
+.info-box h3{
+    margin-bottom: 5px;
+    color: #fff;
+
+}
+
+
+
+
+
+.contact-form{
+    flex: 1 1 400px;
+    background: white;
+    color: #333;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.15);
+
+}
+.contact-form input ,
+.contact-form textarea{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 5px solid #eee;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: 0.3s;
+
+}
+.contact-form input:focus,
+.contact-form textarea:focus{
+border-color: #eebf63;
+ box-shadow: 0 0 5px rgba(238, 191, 99, 0.5); 
+}
+

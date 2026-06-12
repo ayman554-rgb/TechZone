@@ -1,0 +1,114 @@
+/* ملف مشترك لتصميم الرأس والفوتر لجميع الصفحات */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Tahoma","Arial","sans-serif";
+
+
+}
+header{
+    background-color: #232946;
+    color: #fff; /*يجعل النص ابيض*/
+    position:sticky; 
+    top:0; /*يبدأ اعلى الصفحة*/
+    z-index: 1000; 
+
+}
+
+body{
+    background-color: #f9f9f9;
+     color: #232946; 
+     line-height: 1.7; 
+     direction: rtl;
+}
+
+.nav-container{ /*قائمة التنقل*/
+max-width: 1200px;
+margin: auto; /*يتوسط القائمة افقيا في الصفحه*/
+padding: 1rem;
+display: flex;  
+align-items: center; 
+justify-content: space-between; /*يوزع العناصر على طرفين الشعار يسار الروابط يمين*/
+}
+.nav-logo{/*عنوان الصفحه*/
+    font-size: 1.5arm;
+    font-weight:bold ;
+    color: #eca71d; /*النص ذهبي*/
+}
+.nav-menu{/*قائمة الروابط*/
+display: flex;
+gap: 1.5rem; /*المسافة بين كل رابط ورابك*/
+list-style: none;
+}
+/* تنسيق الزر */
+.nav-link{
+    color: #fff;
+    text-decoration: none;
+     transition: 0.3s; /*الحركه سلسه عند التمرير*/
+    border-radius: 20px;
+    padding: 0.3rem 1rem;
+} 
+.nav-link:hover,
+.nav-link.active{
+    background-color: #eebf63;
+    color: #232946;/*الخلفية تصبح ذهبيية والنص لونة غامق*/
+}
+    footer{
+
+        background-color: #232946;/*h.vr ]h;k*/
+        color: #fff;
+        padding: 2rem 0 1rem;
+        margin-top: 2rem;
+    }
+.footer-content{
+    display: flex;
+    flex-wrap: wrap;
+     gap: 2rem;/*مسافة بين كل قسم واخر داخل الفوتر */
+    justify-content: space-between;
+    margin-bottom: 1rem; 
+
+}
+.footer-container{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+.footer-section h3{
+    color: #eebf63;
+    margin-bottom: .7rem;
+}
+.footer-section ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.footer-section ul li{
+    margin-bottom: .5rem;
+}
+.footer-section ul li a{
+    color: #fff;
+    text-decoration: none;
+    transition:color .2s;
+ 
+}
+.footer-section ul li a:hover{
+    color: #eebf63;
+}
+.social-icons a{
+    color: #fff;
+    font-size: 1.3rem;
+    margin-left:.7rem ;
+    transition: color.2s;
+}
+.social-icons a:hover{
+    color: #eebf63;
+}
+.footer-bottom{
+text-align: center;
+color: #aaa;
+font-size: .95rem;
+border-top: 1px solid #444;
+padding-top:.7rem ;
+}
